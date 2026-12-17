@@ -201,7 +201,7 @@ class MedikTemplate extends BaseTemplate {
 			[ 'class' => 'd-flex flex-row flex-wrap' ],
 			$this->getPortlet(
 				'namespaces',
-				$this->data['content_navigation']['namespaces'],
+				$this->data['content_navigation']['associated-pages'],
 				null,
 				[ 'portlet-list-tag' => 'div', 'list-item' => [ 'tag' => 'span' ] ]
 			) .
